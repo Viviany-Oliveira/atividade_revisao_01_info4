@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <title>Resultado do Quiz</title>
+</head>
+<body>
+    <h1>Resultado</h1>
+    
+    <p><strong>Nome:</strong> {{ nome }}</p>
+    
+    <hr>
+    
+    <p><strong>Questão 1:</strong> {{ resultado1 }}</p>
+    <p><strong>Questão 2:</strong> {{ resultado2 }}</p>
+    <p><strong>Questão 3:</strong> {{ resultado3 }}</p>
+    
+    <hr>
+    
+    <p><a href="{% url 'inicial' %}">Voltar ao início</a></p>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <title>Quiz</title>
+</head>
+<body>
+    <h1>Quiz de Conhecimentos Gerais</h1>
+    
+    <form action="{% url 'correcao' %}" method="POST">
+        {% csrf_token %}
+        
+        <p>
+            <label>Digite seu nome:</label><br>
+            <input type="text" name="nome" required>
+        </p>
+        
+        <hr>
+        
+        <p>
+            <strong>1. Qual linguagem é usada para desenvolvimento web frontend?</strong><br>
+            <input type="radio" name="pergunta1" value="a" required> Python<br>
+            <input type="radio" name="pergunta1" value="b"> JavaScript<br>
+            <input type="radio" name="pergunta1" value="c"> C++
+        </p>
+        
+        <p>
+            <strong>2. O que significa HTML?</strong><br>
+            <input type="radio" name="pergunta2" value="a"> Hyper Text Making Language<br>
+            <input type="radio" name="pergunta2" value="b"> Hyper Text Markup Language<br>
+            <input type="radio" name="pergunta2" value="c"> High Tech Modern Language
+        </p>
+        
+        <p>
+            <strong>3. Qual servidor web mais usado com Django?</strong><br>
+            <input type="radio" name="pergunta3" value="a"> Apache<br>
+            <input type="radio" name="pergunta3" value="b"> Nginx<br>
+            <input type="radio" name="pergunta3" value="c"> IIS
+        </p>
+        
+        <hr>
+        
+        <button type="submit">Corrigir</button>
+    </form>
+</body>
+</html>
